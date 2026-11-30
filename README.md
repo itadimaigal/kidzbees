@@ -26,7 +26,7 @@ Features:
 ## Download and install
 
 1. On your Android phone or tablet, open the **Releases** page of this repository and tap the latest release.
-2. Under **Assets**, tap `app-release.apk` to download it.
+2. Under **Assets**, tap `kidzbees.apk` to download it.
 3. Open the downloaded file. If Android asks, allow installs from your browser or file manager (**Install unknown apps**), then tap **Install**.
 4. If Google Play Protect shows a message, choose **More details > Install anyway**. This appears because the app is installed outside the Play Store.
 5. Open **Kidzbees** and play!
